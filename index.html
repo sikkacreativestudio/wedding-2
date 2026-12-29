@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#073d35" />
+  <meta name="description" content="A little invitation to celebrate a beautiful beginning." />
+  <title>Our Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+  <div class="reading-progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <!-- OPENING ENVELOPE -->
+  <section class="opening-screen" id="opening-screen" aria-label="Open wedding invitation">
+    <div class="opening-glow"></div>
+    <div class="opening-copy">
+      <span class="eyebrow">A little note for you</span>
+      <h1>With love,<br /><em>we invite you.</em></h1>
+      <p>Something beautiful is waiting inside.</p>
+    </div>
+
+    <button class="envelope-button" id="open-invitation" type="button" aria-label="Open the wedding invitation">
+      <span class="envelope-shadow"></span>
+      <span class="envelope">
+        <span class="letter-paper">
+          <span class="letter-topline">Together with our families</span>
+          <span class="letter-names">Aarav <i>&</i> Meera</span>
+          <span class="letter-date">20 · 06 · 2027</span>
+          <span class="letter-flower">✿</span>
+        </span>
+        <span class="envelope-back"></span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+        <span class="wax-seal">A<span>♥</span>M</span>
+      </span>
+    </button>
+    <button class="open-hint" id="open-hint" type="button">Open the invitation <span>↗</span></button>
+    <p class="opening-footnote">Please tap the envelope</p>
+  </section>
+
+  <!-- THE SCROLLABLE INVITATION -->
+  <main class="site-shell" id="invitation" aria-hidden="true">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Back to top">A <span>♥</span> M</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#story">Our story</a>
+        <a href="#celebration">The celebration</a>
+        <a href="#venue">Venue</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+      <a class="header-rsvp" href="#rsvp">Save your seat <span>↗</span></a>
+    </header>
+
+    <section class="hero section-pad" id="home">
+      <div class="hero-ornament ornament-one">✳</div>
+      <div class="hero-ornament ornament-two">✿</div>
+      <div class="hero-content">
+        <p class="eyebrow light">Together with our families</p>
+        <h2>Two hearts.<br /><em>One beautiful</em><br />beginning.</h2>
+        <div class="hero-divider"><span>✦</span></div>
+        <p class="hero-intro">Joyfully invite you to be part of<br />the beginning of our forever.</p>
+        <p class="hero-date">SUNDAY <span>·</span> 20 JUNE 2027 <span>·</span> 4:30 PM</p>
+        <a class="button button-outline" href="#celebration">Explore the invitation <span>↓</span></a>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-frame">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="A couple celebrating their wedding" />
+        </div>
+        <div class="image-caption"><span>Est.</span> 2027 <i>—</i> Forever</div>
+      </div>
+      <div class="hero-bottom-note">SCROLL TO DISCOVER <span>↓</span></div>
+    </section>
+
+    <section class="intro-section section-pad" id="story">
+      <div class="section-kicker">A note from the heart <span>✦</span></div>
+      <div class="intro-grid">
+        <div class="intro-title">
+          <p class="eyebrow">The next chapter</p>
+          <h2>Written in the<br /><em>stars, sealed</em><br />with love.</h2>
+          <div class="small-rule"></div>
+        </div>
+        <div class="intro-copy">
+          <p class="dropcap">Some stories are written in the stars, and ours brought us here — to a day filled with promises, laughter, happy tears, and all the people who make our lives special.</p>
+          <p>As we begin this new chapter together, it would mean the world to have you beside us. Please join our families as we celebrate love, friendship, and forever.</p>
+          <div class="signature">With love, <span>Aarav & Meera</span></div>
+        </div>
+      </div>
+      <div class="pressed-flower" aria-hidden="true">❀</div>
+    </section>
+
+    <section class="countdown-section section-pad">
+      <p class="eyebrow light">Counting down to forever</p>
+      <h2>Our day is almost here</h2>
+      <div class="countdown" id="countdown" aria-label="Countdown to the wedding">
+        <div><strong id="days">000</strong><span>Days</span></div>
+        <i>:</i>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <i>:</i>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <i>:</i>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="countdown-note">Until we say “I do”.</p>
+    </section>
+
+    <section class="celebration-section section-pad" id="celebration">
+      <div class="section-kicker">The celebration <span>✦</span></div>
+      <div class="section-heading">
+        <p class="eyebrow">A day to remember</p>
+        <h2>Join us for the <em>moments</em></h2>
+        <p>Three little celebrations, one big reason to come together.</p>
+      </div>
+      <div class="event-grid">
+        <article class="event-card">
+          <div class="event-number">01</div>
+          <div class="event-icon">❀</div>
+          <p class="eyebrow">Saturday · 19 June</p>
+          <h3>Mehndi</h3>
+          <p class="event-time">5:00 PM onwards</p>
+          <p class="event-description">An evening of colour, music, and beautiful traditions with our favourite people.</p>
+          <span class="event-location">The Garden Courtyard</span>
+        </article>
+        <article class="event-card event-card-featured">
+          <div class="event-number">02</div>
+          <div class="event-icon">♡</div>
+          <p class="eyebrow">Sunday · 20 June</p>
+          <h3>The Wedding</h3>
+          <p class="event-time">4:30 PM</p>
+          <p class="event-description">The moment we have been waiting for. Join us as we promise each other forever.</p>
+          <span class="event-location">The Grand Garden</span>
+        </article>
+        <article class="event-card">
+          <div class="event-number">03</div>
+          <div class="event-icon">✧</div>
+          <p class="eyebrow">Sunday · 20 June</p>
+          <h3>Reception</h3>
+          <p class="event-time">7:00 PM onwards</p>
+          <p class="event-description">Good food, warm hugs, happy dancing, and memories we will keep close.</p>
+          <span class="event-location">The Grand Garden</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div>
+      <p>Whatever our souls are made of,<br /><em>his and mine are the same.</em></p>
+      <span>— Emily Brontë</span>
+    </section>
+
+    <section class="venue-section section-pad" id="venue">
+      <div class="venue-image">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1300&q=85" alt="Elegant wedding reception table setting" />
+        <span class="venue-image-label">A place to make memories</span>
+      </div>
+      <div class="venue-details">
+        <p class="eyebrow">The place</p>
+        <h2>Meet us<br /><em>in the garden.</em></h2>
+        <div class="small-rule"></div>
+        <h3>The Grand Garden</h3>
+        <p>Seaside Road, Fort Kochi<br />Kerala, India</p>
+        <p class="venue-time">Sunday, 20 June 2027<br />4:30 PM onwards</p>
+        <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Fort+Kochi+Kerala" target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
+        <p class="venue-note">The venue and map link are sample details. Replace them with your wedding location.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad">
+      <div class="section-kicker">Little glimpses <span>✦</span></div>
+      <div class="section-heading">
+        <p class="eyebrow">A few lovely moments</p>
+        <h2>Love, in <em>pictures.</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-photo photo-tall" type="button" data-full="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=90" aria-label="View wedding photograph">
+          <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85" alt="Wedding couple portrait" loading="lazy" />
+        </button>
+        <button class="gallery-photo" type="button" data-full="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=90" aria-label="View wedding photograph">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85" alt="Wedding celebration detail" loading="lazy" />
+        </button>
+        <button class="gallery-photo" type="button" data-full="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1600&q=90" aria-label="View wedding photograph">
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85" alt="Wedding flowers and details" loading="lazy" />
+        </button>
+      </div>
+      <p class="gallery-hint">Tap a photograph to view it.</p>
+    </section>
+
+    <section class="rsvp-section section-pad" id="rsvp">
+      <div class="rsvp-decoration">✿</div>
+      <p class="eyebrow light">The best gift is your presence</p>
+      <h2>Will you join<br /><em>our forever?</em></h2>
+      <p class="rsvp-copy">Please let us know by 01 June 2027.<br />We cannot wait to celebrate with you.</p>
+      <button class="button button-light" id="rsvp-open" type="button">Kindly RSVP <span>↗</span></button>
+      <div class="rsvp-footer-note">AARAV <span>♥</span> MEERA · 20.06.2027</div>
+    </section>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home">A <span>♥</span> M</a>
+      <p>Made with love, for a day to remember.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+      <small>© 2027 · Our Wedding Day</small>
+    </footer>
+  </main>
+
+  <!-- RSVP DIALOG -->
+  <dialog class="rsvp-dialog" id="rsvp-dialog" aria-labelledby="rsvp-title">
+    <button class="dialog-close" id="rsvp-close" type="button" aria-label="Close RSVP form">×</button>
+    <p class="eyebrow">A little reply</p>
+    <h2 id="rsvp-title">Will we see you <em>there?</em></h2>
+    <p class="dialog-intro">Please share your response below.</p>
+    <form id="rsvp-form">
+      <label for="guest-name">Your name</label>
+      <input id="guest-name" name="name" type="text" placeholder="Full name" required />
+      <label for="guest-count">Number of guests</label>
+      <select id="guest-count" name="guests" required>
+        <option value="1">1 guest</option>
+        <option value="2">2 guests</option>
+        <option value="3">3 guests</option>
+        <option value="4">4 guests</option>
+        <option value="5">5 guests</option>
+      </select>
+      <label for="attendance">Your response</label>
+      <select id="attendance" name="attendance" required>
+        <option value="joyfully accepts">Joyfully accepts</option>
+        <option value="regretfully declines">Regretfully declines</option>
+      </select>
+      <label for="guest-message">A note for the couple <span>(optional)</span></label>
+      <textarea id="guest-message" name="message" rows="3" placeholder="Write a little message..."></textarea>
+      <button class="button button-dark submit-rsvp" type="submit">Send RSVP <span>↗</span></button>
+      <p class="form-note">Demo form: responses are saved only in this browser. Connect a form service or backend to receive RSVPs online.</p>
+    </form>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photograph preview">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photograph">×</button>
+    <img id="lightbox-image" src="" alt="Enlarged wedding photograph" />
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
